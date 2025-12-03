@@ -5,6 +5,7 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
+    "asyncio>=4.0.0",
     "langchain>=1.1.0",
     "langchain-openai>=1.1.0",
     "langgraph>=1.0.4",
@@ -13,5 +14,6 @@ dependencies = [
     "pyaudio>=0.2.14",
     "pymongo>=4.15.5",
     "python-dotenv>=1.2.1",
+    "pyttsx3>=2.99",
     "speechrecognition>=3.14.4",
 ]

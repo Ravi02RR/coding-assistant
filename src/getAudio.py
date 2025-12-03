@@ -1,12 +1,15 @@
 import speech_recognition as sr
+from .texttospeach import textToSpeech
 
 
 def getSoundfromUser():
     r = sr.Recognizer()
     with sr.Microphone() as source:
         r.adjust_for_ambient_noise(source)
+        textToSpeech("Please say something")
         print("Say something!")
         audio = r.listen(source)
+        textToSpeech("Processing audio from your microphone.......")
         print("Processing audio from your microphone.......")
         try:
             your_voice=r.recognize_google(audio)
